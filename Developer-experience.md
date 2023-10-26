@@ -1,1 +1,1 @@
-Naast dat ik voor spatwater een website in Gatsby heb gemaakt ben ik ook mijn portfolio gaan maken in het zelfde framework. [Hier] (https://github.com/Knetters/Knetters)is de repo van dit project.
+Naast dat ik voor spatwater een website in Gatsby heb gemaakt ben ik ook mijn portfolio gaan maken in het zelfde framework. [Hier](https://github.com/Knetters/Knetters) is de repo van dit project.
