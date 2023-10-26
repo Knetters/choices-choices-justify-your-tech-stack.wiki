@@ -1,3 +1,3 @@
-User experience
-Developer experience
-Content management experiance
+* User experience
+* Developer experience
+* Content management experience
