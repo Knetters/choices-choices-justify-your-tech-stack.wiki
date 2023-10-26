@@ -1,4 +1,4 @@
-De doelgroep van Spatwater is divers, daarom moet de tech stack ook niet voor één specifieke groep gemaakt zijn. Hier onder beschrijf ik een aantal doelgroepen en voordelen van het gebruiken van Gatsby en contentful.
+De doelgroep van Spatwater is divers, daarom moet de tech stack ook niet voor één specifieke groep gemaakt zijn. Hier onder beschrijf ik een aantal doelgroepen en voordelen van het gebruiken van Gatsby en Contentful.
 
 * Milieubewuste Ondernemers: Voor degenen die het milieu serieus nemen en hun bedrijfsactiviteiten duurzamer willen maken, biedt de website van Spatwater waardevolle inzichten en casestudies over waterbesparing en klimaatvriendelijke praktijken. Gatsby's snelle laadtijden zorgen ervoor dat deze ondernemers snel toegang hebben tot de benodigde informatie, zelfs als ze onderweg zijn.
 
