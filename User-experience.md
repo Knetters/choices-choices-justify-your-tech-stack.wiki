@@ -1,0 +1,9 @@
+De doelgroep van Spatwater is divers, en de technische stack die ze hebben gekozen, is de sleutel tot het bieden van de best mogelijke ervaring aan al hun stakeholders.
+
+1. Milieubewuste Ondernemers: Voor degenen die het milieu serieus nemen en hun bedrijfsactiviteiten duurzamer willen maken, biedt de website van Spatwater waardevolle inzichten en casestudies over waterbesparing en klimaatvriendelijke praktijken. Gatsby's snelle laadtijden zorgen ervoor dat deze ondernemers snel toegang hebben tot de benodigde informatie, zelfs als ze onderweg zijn.
+
+2. Waterexperts en Professionals: Waterconsultants en experts vertrouwen op Spatwater voor de nieuwste informatie over waterverbruik en milieuvriendelijke oplossingen. Contentful als CMS maakt het eenvoudig om actuele artikelen en projectgegevens toe te voegen, waardoor de website een betrouwbare bron blijft voor professionals die streven naar een duurzame toekomst.
+
+3. Algemene Publiek: Ook de algemene bevolking heeft belang bij de boodschap van Spatwater. Het gebruik van Gatsby zorgt ervoor dat de website toegankelijk is voor iedereen, ongeacht hun technische vaardigheden of het apparaat dat ze gebruiken. Dit draagt bij aan een brede verspreiding van bewustwording over waterbehoud en klimaatkwesties.
+
+Spatwater begrijpt dat een sterke online aanwezigheid cruciaal is voor het bereiken van hun doelen. Door Gatsby en Contentful te omarmen, hebben ze een technische stack gekozen die snelheid, toegankelijkheid, contentbeheer en beveiliging combineert. Dit maakt hun website een krachtig instrument om duurzaamheid te bevorderen, terwijl het voor iedereen, ongeacht hun technologische achtergrond, een inspirerende en educatieve ervaring biedt.
