@@ -1,5 +1,15 @@
 Naast dat ik voor spatwater een website in Gatsby heb gemaakt ben ik ook mijn portfolio gaan maken in het zelfde framework. [Hier](https://github.com/Knetters/Knetters) is de repo van dit project. Zo heb ik de afgelopen paar weken best wat ervaring opgedaan binnen het framework.
 
+## Setup en uiterlijk
+
+De setup van Gatsby was ook erg makkelijk. Je kan vanuit de website kiezen uit themas.Ik heb gekozen voor het hello world thema zodat ik een leeg maar wel werkende versie kreeg van mijn framework. De CLI was ook erg goed te lezen en was heel duidelijk. Het duurt wel een tijdje voordat je website gebuild is maar wanneer je de live versie eenmaal hebt hoef je het niet nog eens te builden als je veranderingen doet aan de code.
+
+### Errors
+
+Errors waren duidelijk, misschien wel een beetje te duidelijk want als je ook maar één error hebt in je project doet gelijk niks het meer ookal zal dit wel het geval zijn in SvelteKit. De warning kan je negeren maar vaak zijn er snelle oplossingen voor. Alle warnings worden namelijk in de CLI weergegeven en zijn erg duidelijk. Ze vertellen waar een fout zit en waarom dit niet helemaal goed gaat. Je kan dan makkelijk de warning oplossen. 
+
+Er zijn ook momenten gehad waarin ik wat problemen had met mijn packages, volgens mij heeft dit niks te maken met Gatsby zelf maar ik vond het wel fijn dat ik alleen maar `npm audit fix --force` hoefde te typen en toen was alles opgelost.
+
 ## Inladen normaal JavaScript
 
 Ik wilde graag normale JavaScript code schrijven. Dit lukte niet omdat alle JavaScript code die je schrijft als react JavaScript wordt gezien. Ik heb hier best lang op vast gezeten tot dat ik las over helmet in [dit](https://stackoverflow.com/questions/54834930/how-to-include-local-javascript-on-a-gatsby-page) artikel.
