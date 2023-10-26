@@ -1,3 +1,5 @@
+## Doelgroepen
+
 De doelgroep van Spatwater is divers, daarom moet de tech stack ook niet voor één specifieke groep gemaakt zijn. Hier onder beschrijf ik een aantal doelgroepen en voordelen van het gebruiken van Gatsby en Contentful.
 
 * Milieubewuste Ondernemers: Voor degenen die het milieu serieus nemen en hun bedrijfsactiviteiten duurzamer willen maken, biedt de website van Spatwater waardevolle inzichten en casestudies over waterbesparing en klimaatvriendelijke praktijken. Gatsby's snelle laadtijden zorgen ervoor dat deze ondernemers snel toegang hebben tot de benodigde informatie, zelfs als ze onderweg zijn.
@@ -5,6 +7,8 @@ De doelgroep van Spatwater is divers, daarom moet de tech stack ook niet voor é
 * Waterexperts en Professionals: Waterconsultants en experts vertrouwen op Spatwater voor de nieuwste informatie over waterverbruik en milieuvriendelijke oplossingen. Contentful als CMS maakt het eenvoudig om actuele artikelen en projectgegevens toe te voegen, waardoor de website een betrouwbare bron blijft voor professionals die streven naar een duurzame toekomst.
 
 * Algemene Publiek: Ook de algemene bevolking heeft belang bij de boodschap van Spatwater. Het gebruik van Gatsby zorgt ervoor dat de website toegankelijk is voor iedereen, ongeacht hun technische vaardigheden of het apparaat dat ze gebruiken. Dit draagt bij aan een brede verspreiding van bewustwording over waterbehoud en klimaatkwesties.
+
+## SEO
 
 Spatwater wil graag dat er goed word nagedacht over SEO, hier zijn Gatsby en Contentful ook van toepassing.
 
