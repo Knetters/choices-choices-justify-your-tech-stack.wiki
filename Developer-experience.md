@@ -10,9 +10,15 @@ Errors waren duidelijk, misschien wel een beetje te duidelijk want als je ook ma
 
 Er zijn ook momenten gehad waarin ik wat problemen had met mijn packages, volgens mij heeft dit niks te maken met Gatsby zelf maar ik vond het wel fijn dat ik alleen maar `npm audit fix --force` hoefde te typen en toen was alles opgelost.
 
+## CSS
+
+Waar ik al meteen tegen aan liep was het schrijven van CSS. In SvelteKit heeft iedereen in hun eigen componenten gewerkt en dus ook eigen CSS geschreven. In Gatsby werkt dat niet zo en moet je alles in één CSS document schijven. Ik kwam in de problemen omdat we bijvoorbeeld `section` op 5 verschillende manieren gestyled hebben. Je moet hier dus iets specifieker zijn. Daarboven op raden ze je aan om met `className=""` te werken in de plaats van `class=""`. Dit is volgens mij omdat react ook classes gebruikt en dat kan soms botsen met elkaar.
+
 ## Inladen normaal JavaScript
 
 Ik wilde graag normale JavaScript code schrijven. Dit lukte niet omdat alle JavaScript code die je schrijft als react JavaScript wordt gezien. Ik heb hier best lang op vast gezeten tot dat ik las over helmet in [dit](https://stackoverflow.com/questions/54834930/how-to-include-local-javascript-on-a-gatsby-page) artikel.
+
+Later ben ik er achter gekomen dat je iets soort gelijkt kan gebruiken als in SvelteKit. Je kan boven aan je component `useEffect` schrijven en daarbinnen kan je net als in `onMount()` in SvelteKit je JavaScript schrijven. Heel handig dus!
 
 ## Plugins
 
